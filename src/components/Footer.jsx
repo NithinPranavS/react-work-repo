@@ -25,7 +25,7 @@ function Footer() {
             <li>Get Help</li>
             <li>Privacy Policy</li>
             <li>Terms & Conditions</li>
-            <li>Contact Us</li>
+            <li>Contact Me</li>
           </ul>
         </div>
       </div>
